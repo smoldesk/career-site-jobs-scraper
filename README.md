@@ -1,8 +1,8 @@
 # Career Site & Remote Jobs Scraper
 
-![Career Site Jobs Scraper: live jobs from 12,000+ company career sites on Greenhouse, Lever, Ashby and Workday](https://raw.githubusercontent.com/smoldesk/apify-scrapers/main/assets/career-site/banner.webp)
+![Career Site Jobs Scraper: live jobs from 7,000+ company career sites on Greenhouse, Lever and Ashby](https://raw.githubusercontent.com/smoldesk/apify-scrapers/main/assets/career-site/banner.webp)
 
-Search live jobs straight from company career sites on Greenhouse, Lever, Ashby and Workday. Over 12,000 boards and 1 million open jobs. Find remote jobs you can take from your country, with visa sponsorship and salary in USD. No login. Runs on [Apify](https://apify.com/smoldesk/career-site-jobs-scraper).
+Search live jobs straight from company career sites on Greenhouse, Lever and Ashby. Over 7,000 boards and 230,000 open jobs. Find remote jobs you can take from your country, with visa sponsorship and salary in USD. No login. Runs on [Apify](https://apify.com/smoldesk/career-site-jobs-scraper).
 
 ## What you get
 
@@ -80,22 +80,22 @@ Pay per result. No monthly fee.
 | Boards read | $0.006 per 1,000 boards ($0.004 until 21 Nov 2026) |
 | Closed-job notice | Free |
 
-A full scan of the directory reads about 12,900 boards, which adds about $0.08.
+A full scan of the directory reads about 7,500 boards, which adds about $0.05.
 
 ## Limits
 
 - iCIMS, Taleo, SuccessFactors and BambooHR are not supported.
 - Job aggregators on Lever or Greenhouse can flood results. Use `excludeCompanies` and `maxJobsPerCompany`.
 - Careers pages with their own front end may not be detected. Paste the board URL instead.
-- Some Workday tenants throttle automated requests and are skipped after retries.
+- Workday blocks most requests from cloud servers, so it is not in the directory search. A Workday site pasted in `companies` is tried once and is free if it is blocked.
 
 ## FAQ
 
-**Do I need an account or API key for Greenhouse, Lever or Workday?**
+**Do I need an account or API key for Greenhouse, Lever or Ashby?**
 No. This reads the public job boards candidates see.
 
 **How do I search jobs across many companies at once?**
-Leave `companies` empty and set `titleKeywords`. The directory covers 12,000+ boards.
+Leave `companies` empty and set `titleKeywords`. The directory covers 7,000+ boards.
 
 **How do I get all jobs of one company?**
 Put the company name, careers URL or `ats:slug` in `companies`. Set `maxJobs` to the number you need.
